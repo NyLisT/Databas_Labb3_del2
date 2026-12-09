@@ -65,6 +65,10 @@ public class Main implements CommandLineRunner {
                 default:
                     IO.println("Ogiltigt val, försök igen.");
             }
+            if (running) {
+                IO.println("Tryck Enter för att fortsätta: ");
+                IO.readln();
+            }
         }
     }
 }
