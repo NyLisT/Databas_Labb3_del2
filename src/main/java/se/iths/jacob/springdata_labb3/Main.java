@@ -27,7 +27,7 @@ public class Main implements CommandLineRunner {
         boolean running = true;
 
         while (running) {
-            IO.println("\n--- MENY ---");
+            IO.println("--- MENY ---");
             IO.println("1. Skapa en ny person");
             IO.println("2. Visa alla personer");
             IO.println("3. Avsluta");
@@ -58,7 +58,7 @@ public class Main implements CommandLineRunner {
                     break;
 
                 case "3":
-                    IO.println("Avslutar applikationen...");
+                    IO.println("Avslutar applikationen");
                     running = false;
                     break;
 
